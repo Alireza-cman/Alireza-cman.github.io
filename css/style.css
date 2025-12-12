@@ -8541,3 +8541,225 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+/* Custom styles for About page */
+.timeline-item {
+  margin-bottom: 40px;
+  padding: 30px;
+  background: #fff;
+  border-left: 4px solid #78d5ef;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.timeline-item:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  transform: translateX(5px);
+}
+
+.timeline-item h3 {
+  color: #000;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.timeline-item h4 {
+  color: #78d5ef;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.publication-item {
+  margin-bottom: 30px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.publication-item:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+.publication-item h4 {
+  color: #000;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.publication-item p {
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.publication-item strong {
+  color: #000;
+  font-weight: 600;
+}
+
+.project-item {
+  margin-bottom: 40px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.project-item:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.project-item h3 {
+  color: #000;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.project-item p {
+  margin-bottom: 10px;
+  line-height: 1.8;
+}
+
+.skill-category {
+  margin-bottom: 30px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.skill-category:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+.skill-category h3 {
+  color: #78d5ef;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.skill-category p {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.service {
+  padding: 30px;
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.service:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.service .icon {
+  font-size: 3rem;
+  color: #78d5ef;
+  margin-bottom: 20px;
+}
+
+.service h3 {
+  color: #000;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.service p {
+  color: #666;
+  line-height: 1.8;
+}
+
+.contact-form {
+  border-radius: 5px;
+}
+
+.contact-info {
+  border-radius: 5px;
+  height: 100%;
+}
+
+.contact-info h3 {
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.contact-info h4 {
+  color: #78d5ef;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  color: #666;
+  line-height: 1.8;
+}
+
+.box {
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.box:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.box .icon {
+  font-size: 2.5rem;
+  color: #78d5ef;
+  margin-bottom: 15px;
+}
+
+.box h3 {
+  color: #000;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.box p {
+  color: #666;
+  margin-bottom: 0;
+}
+
+.box a {
+  color: #78d5ef;
+  text-decoration: none;
+}
+
+.box a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+  .timeline-item,
+  .publication-item,
+  .project-item,
+  .skill-category {
+    padding: 20px;
+  }
+  
+  .timeline-item h3,
+  .project-item h3 {
+    font-size: 1.3rem;
+  }
+}
