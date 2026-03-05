@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Alireza Keshavarzian - PhD Candidate and Applied ML Researcher.">
+  <title>Resume | Alireza Keshavarzian</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Alireza<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1>Resume</h1>
+    <p>Education, experience, skills, and publications</p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Download Button -->
+    <div class="text-center mb-4">
+      <a href="Kesha_resume.pdf" class="resume-download" download>
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+          <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+        </svg>
+        Download Resume (PDF)
+      </a>
+    </div>
+
+    <!-- Summary -->
+    <section class="section resume-section">
+      <div class="section-header">
+        <div class="section-icon">📋</div>
+        <h2>Summary</h2>
+      </div>
+      <div class="card">
+        <ul style="list-style: none; margin: 0;">
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            Applied Machine Learning Scientist with a PhD in Computer Engineering, specializing in representation learning and graph-based ML for images & time-series, structured data.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            Led development of advanced ML models for multivariate clinical time-series and images, combining attention-based fusion, robust representation learning, and uncertainty quantification for real-world healthcare deployment.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            Architected and deployed GNN-based models for scalable graph inference in production systems.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            Designed LLM systems, including Retrieval-Augmented Generation (RAG) pipelines using OpenAI SDK and LangGraph.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section resume-section">
+      <div class="section-header">
+        <div class="section-icon">💼</div>
+        <h2>Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Dec 2020 – Present</div>
+          <div class="timeline-title">Data Scientist (Clinical Time-Series ML)</div>
+          <div class="timeline-subtitle">University Health Network (UHN)</div>
+          <div class="timeline-location">Toronto, ON</div>
+          <ul class="timeline-details">
+            <li>Led a 5-year oscillometry–PFT ML pipeline for pulmonary patients, unifying SQL/Excel/file-based hospital data with patient matching and reproducible quality control.</li>
+            <li>Developed OscilloFusion (multi-channel fusion with attention for oscillometry classification), reaching ~80% accuracy and delivering <strong>+5 percentage-point</strong> improvement over conventional deep-learning baselines.</li>
+            <li>Applied robustness strategies: augmentation, synthetic generation (GAN/cGAN), and random feature representations.</li>
+            <li>Evaluated model performance under real-world constraints including noisy labels and data drift, and implemented <strong>calibrated uncertainty estimates</strong> to support risk-aware decision-making.</li>
+            <li>Built an <strong>interactive clinician tool</strong> to explore signals, verify predictions, inspect explanations, and swap/compare ML backbones.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Jun 2025 – Sep 2025</div>
+          <div class="timeline-title">Machine Learning Internship (CAD Automation)</div>
+          <div class="timeline-subtitle">DraftAid</div>
+          <div class="timeline-location">Toronto, ON</div>
+          <ul class="timeline-details">
+            <li>Built an ML pipeline that converts CAD drawings into structured geometric graphs for model processing.</li>
+            <li>Designed and trained a graph neural network to recommend annotation links, achieving <strong>94% recall</strong> and reducing reliance on expert manual annotation.</li>
+            <li>Formulated drafting as <strong>conditional autoregressive graph inference</strong> (state-dependent sequential annotation selection).</li>
+            <li>Integrated a human-in-the-loop workflow to replace manual entry with efficient model verification.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">May 2020 – Oct 2020</div>
+          <div class="timeline-title">Data Scientist</div>
+          <div class="timeline-subtitle">SnappFood</div>
+          <div class="timeline-location">Tehran, Iran</div>
+          <ul class="timeline-details">
+            <li>Engineered a <strong>hybrid recommendation engine</strong> fusing latent matrix factorization with real-time behavioral features to personalize user feeds (PySpark ML).</li>
+            <li>Devised spatio-temporal predictive models for delivery time estimation (ETA), integrating geographic and traffic signals to optimize logistics planning.</li>
+            <li>Designed and analyzed <strong>A/B tests</strong>; evaluated CTR, conversion, funnel drop-off, and churn/retention cohorts.</li>
+            <li>Developed scalable Hadoop/Spark analytics and dashboards (Tableau, Power BI) for city/vendor/item-level insights.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Nov 2016 – Apr 2020</div>
+          <div class="timeline-title">Software Engineer Team Lead</div>
+          <div class="timeline-subtitle">Atrovan</div>
+          <div class="timeline-location">Tehran, Iran</div>
+          <ul class="timeline-details">
+            <li>Architected a multi-tenant IoT backend for high-throughput ingestion, telemetry analytics, and access control.</li>
+            <li>Built event-driven services in Golang with <strong>Kafka</strong> for async processing, fault tolerance, and back-pressure.</li>
+            <li>Implemented REST APIs and pipelines using MySQL/MongoDB with Redis caching; led backend + React teams.</li>
+            <li>Implemented end-to-end fleet management pipelines: custom GPS telemetry protocols, streaming ingestion, ETA computation, and geospatial indexing.</li>
+            <li>Led and mentored a cross-functional team of backend and frontend engineers; defined technical roadmap.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section resume-section">
+      <div class="section-header">
+        <div class="section-icon">🎓</div>
+        <h2>Education</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">2021 – 2026</div>
+          <div class="timeline-title">PhD in Electrical and Computer Engineering</div>
+          <div class="timeline-subtitle">University of Toronto</div>
+          <div class="timeline-location">Toronto, ON</div>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem;">
+            <strong>Focus:</strong> Healthcare ML, Contrastive learning, Time-series representation learning
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2016 – 2019</div>
+          <div class="timeline-title">MSc in Electrical and Computer Engineering</div>
+          <div class="timeline-subtitle">Amirkabir University of Technology</div>
+          <div class="timeline-location">Tehran, Iran</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2012 – 2016</div>
+          <div class="timeline-title">BSc in ECE and CS (Double Major)</div>
+          <div class="timeline-subtitle">Amirkabir University of Technology</div>
+          <div class="timeline-location">Tehran, Iran</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section resume-section">
+      <div class="section-header">
+        <div class="section-icon">🛠️</div>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4>Programming Languages</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C/C++</span>
+            <span class="skill-tag">Golang</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4>ML / Data Science</h4>
+          <div class="skill-list">
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">PyTorch Geometric</span>
+            <span class="skill-tag">scikit-learn</span>
+            <span class="skill-tag">sktime</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">Airflow</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4>LLM / Generative AI</h4>
+          <div class="skill-list">
+            <span class="skill-tag">OpenAI SDK</span>
+            <span class="skill-tag">LangGraph</span>
+            <span class="skill-tag">LangChain</span>
+            <span class="skill-tag">JAX</span>
+            <span class="skill-tag">RAG</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4>Data & Systems</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Spark/PySpark</span>
+            <span class="skill-tag">Hadoop</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Kafka</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">CI/CD</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4>Databases</h4>
+          <div class="skill-list">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">Cassandra</span>
+            <span class="skill-tag">SQLite</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4>Cloud & Deployment</h4>
+          <div class="skill-list">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Azure</span>
+            <span class="skill-tag">GCP</span>
+            <span class="skill-tag">EC2</span>
+            <span class="skill-tag">S3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="section resume-section">
+      <div class="section-header">
+        <div class="section-icon">📚</div>
+        <h2>Selected Publications</h2>
+      </div>
+      <div class="card">
+        <ul style="list-style: none; margin: 0;">
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 1rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <a href="https://doi.org/10.1109/MLSP58920.2024.10734772" target="_blank"><strong>HIERVAR: A Hierarchical Feature Selection Method for Time Series Analysis</strong></a>. <em>IEEE MLSP 2024</em>.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 1rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <a href="https://doi.org/10.1109/ICC51166.2024.10622671" target="_blank"><strong>Time Series Classification Using Convolutional Kernel and Adaptive Dynamic Thresholding</strong></a>. <em>IEEE ICC 2024</em>.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 1rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <a href="https://doi.org/10.1109/ICASSP49357.2023.10094305" target="_blank"><strong>Representation Learning of Clinical Multivariate Time Series with Random Filter Banks</strong></a>. <em>ICASSP 2023</em>.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 1rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <a href="https://doi.org/10.1109/MLSP55844.2023.10285973" target="_blank"><strong>RASTER: Representation Learning for Time Series Classification using Scatter Score and Randomized Threshold Exceedance Rate</strong></a>. <em>IEEE MLSP 2023</em>.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <a href="https://doi.org/10.1016/j.future.2019.06.009" target="_blank"><strong>Modified Deep Residual Network Architecture Deployed on Serverless IoT Platform Based on Human Activity Recognition Application</strong></a>. <em>Future Generation Computer Systems (Elsevier)</em>.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Under Review -->
+    <section class="section resume-section">
+      <div class="section-header">
+        <div class="section-icon">📝</div>
+        <h2>Manuscripts Under Review</h2>
+      </div>
+      <div class="card">
+        <ul style="list-style: none; margin: 0;">
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <strong>CoMIND: A Contrastive Multi-metric Approach to Informative and Discriminative Feature Selection</strong> — submitted to <em>ICASSP 2026</em>.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <strong>CURVE: Contrastive Unsupervised Representation-based Variable Elimination</strong> — submitted to <em>IEEE TPAMI</em>.
+          </li>
+          <li style="position: relative; padding-left: 1.5rem; line-height: 1.6;">
+            <span style="position: absolute; left: 0; color: var(--accent);">▸</span>
+            <strong>Random Representation Learning based on Segmented Pooling Layer and Information Spread Detector</strong> — submitted to <em>IEEE TAI</em>.
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Alireza Keshavarzian. All rights reserved.</p>
+    <p style="margin-top: 0.5rem;">
+      <a href="mailto:keshavarzian.alireza@gmail.com">keshavarzian.alireza@gmail.com</a> · 
+      <a href="https://github.com/Alireza-cman" target="_blank">GitHub</a> · 
+      <a href="https://scholar.google.ca/citations?hl=en&user=hl8PGP0AAAAJ" target="_blank">Google Scholar</a>
+    </p>
+  </footer>
+
+  <!-- Mobile Nav Toggle Script -->
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

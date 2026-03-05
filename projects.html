@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Alireza Keshavarzian - Research projects in Machine Learning, Healthcare AI, and Software Engineering.">
+  <title>Projects | Alireza Keshavarzian</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Alireza<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1>Projects</h1>
+    <p>Research projects, industry applications, and academic work</p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- PhD Research -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🎓</div>
+        <h2>PhD Research</h2>
+      </div>
+      <div class="card-grid card-grid-2">
+        <div class="card project-card">
+          <span class="project-type">Thesis</span>
+          <h3>Context-Aware Stochastic Representation Learning (RASTER)</h3>
+          <p>Pioneered segmentation-aware time-series representations and random representation learning methods to capture <strong>where discriminative information occurs over time</strong>. Introduced temporal localization to random kernel networks that outperforms global pooling in non-stationary, weakly supervised regimes.</p>
+          <p>This framework enables scalable foundation-style representations for sparse, high-frequency clinical signals through segment-wise random convolution networks that capture granular temporal dynamics.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">NumPy</span>
+            <span class="tech-tag">scikit-learn</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">Research</span>
+          <h3>Self-Supervised Feature Learning (CURVE)</h3>
+          <p>Created a <strong>contrastive learning framework</strong> to optimize high-dimensional random embeddings without labeled data. Leveraged data augmentation strategies and information-theoretic proofs to strictly guarantee feature utility in an unsupervised setting.</p>
+          <p>The framework enables effective feature selection for time series classification when labeled samples are scarce or expensive to obtain.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Contrastive Learning</span>
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">Information Theory</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">Research</span>
+          <h3>Attention-Based Fusion Models (OscilloFusion)</h3>
+          <p>Built a <strong>multi-channel fusion architecture</strong> utilizing modern attention mechanisms to integrate complex respiratory oscillometry data. Achieved state-of-the-art discriminability with ~80% accuracy under limited-data constraints, delivering +5 percentage-point improvement over conventional deep-learning baselines.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Attention Mechanisms</span>
+            <span class="tech-tag">Multi-Channel Fusion</span>
+            <span class="tech-tag">Healthcare ML</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">Research</span>
+          <h3>Trustworthy AI for Healthcare</h3>
+          <p>Deployed <strong>conformal prediction pipelines</strong> to quantify uncertainty and model label noise in clinical applications. Implemented calibrated uncertainty estimates to support risk-aware decision-making, ensuring robustness against distribution shifts in safety-critical medical datasets.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Uncertainty Quantification</span>
+            <span class="tech-tag">Conformal Prediction</span>
+            <span class="tech-tag">Clinical ML</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industry Projects -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">💼</div>
+        <h2>Industry Projects</h2>
+      </div>
+      <div class="card-grid card-grid-2">
+        <div class="card project-card">
+          <span class="project-type">Healthcare</span>
+          <h3>Clinical ML Pipeline at UHN</h3>
+          <p>Led a <strong>5-year oscillometry–PFT ML pipeline</strong> for pulmonary patients at University Health Network. Unified SQL/Excel/file-based hospital data with patient matching and reproducible quality control. Built an interactive clinician tool to explore signals, verify predictions, inspect explanations, and compare ML backbones.</p>
+          <ul style="margin-top: 0.75rem; margin-left: 1.25rem; color: var(--text-secondary); font-size: 0.95rem;">
+            <li>Applied robustness strategies: augmentation, synthetic generation (GAN/cGAN)</li>
+            <li>Evaluated model performance under noisy labels and data drift</li>
+            <li>Implemented calibrated uncertainty estimates for clinical workflows</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">SQL</span>
+            <span class="tech-tag">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">CAD Automation</span>
+          <h3>GNN-Based Annotation System at DraftAid</h3>
+          <p>Built an ML pipeline that converts <strong>CAD drawings into structured geometric graphs</strong> for model processing. Designed and trained a graph neural network to recommend annotation links, achieving <strong>94% recall</strong> and significantly reducing reliance on expert manual annotation.</p>
+          <ul style="margin-top: 0.75rem; margin-left: 1.25rem; color: var(--text-secondary); font-size: 0.95rem;">
+            <li>Formulated drafting as conditional autoregressive graph inference</li>
+            <li>State-dependent sequential annotation selection</li>
+            <li>Integrated human-in-the-loop workflow for efficient model verification</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">PyTorch Geometric</span>
+            <span class="tech-tag">GNN</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">CAD</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">Data Science</span>
+          <h3>Recommendation Engine at SnappFood</h3>
+          <p>Engineered a <strong>hybrid recommendation engine</strong> fusing latent matrix factorization with real-time behavioral features to personalize user feeds. Devised spatio-temporal predictive models for delivery time estimation (ETA), integrating geographic and traffic signals for logistics optimization.</p>
+          <ul style="margin-top: 0.75rem; margin-left: 1.25rem; color: var(--text-secondary); font-size: 0.95rem;">
+            <li>Designed and analyzed A/B tests for CTR, conversion, and retention</li>
+            <li>Developed scalable Hadoop/Spark analytics and dashboards</li>
+            <li>City/vendor/item-level insights using Tableau and Power BI</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">PySpark ML</span>
+            <span class="tech-tag">Hadoop</span>
+            <span class="tech-tag">Tableau</span>
+            <span class="tech-tag">A/B Testing</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">Backend Engineering</span>
+          <h3>IoT Platform at Atrovan</h3>
+          <p>Architected a <strong>multi-tenant IoT backend</strong> for high-throughput ingestion, telemetry analytics, and access control. Built event-driven services in Golang with Kafka for async processing, fault tolerance, and back-pressure handling.</p>
+          <ul style="margin-top: 0.75rem; margin-left: 1.25rem; color: var(--text-secondary); font-size: 0.95rem;">
+            <li>Implemented REST APIs with MySQL/MongoDB and Redis caching</li>
+            <li>End-to-end fleet management: GPS telemetry, ETA computation, geospatial indexing</li>
+            <li>Led backend + React teams; defined technical roadmap</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Golang</span>
+            <span class="tech-tag">Kafka</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">Redis</span>
+            <span class="tech-tag">React</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal / Side Projects -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🚀</div>
+        <h2>Side Projects</h2>
+      </div>
+      <div class="card-grid card-grid-2">
+        <div class="card project-card">
+          <span class="project-type">LLM Application</span>
+          <h3>Job Application Tracker & Resume Tailoring System</h3>
+          <p>Designed and deployed a <strong>multi-user job tracker</strong> with Streamlit, SQLite, and AWS EC2, featuring secure authentication and per-user application management. Built a LangGraph LLM pipeline to extract structured job data from URLs or pasted descriptions with validated JSON outputs.</p>
+          <ul style="margin-top: 0.75rem; margin-left: 1.25rem; color: var(--text-secondary); font-size: 0.95rem;">
+            <li>Guardrailed LaTeX resume tailoring engine enforcing 2-page limits</li>
+            <li>RAG-based customization for role-specific resumes and cover letters</li>
+            <li>Interview preparation material generation</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">LangGraph</span>
+            <span class="tech-tag">OpenAI SDK</span>
+            <span class="tech-tag">Streamlit</span>
+            <span class="tech-tag">AWS EC2</span>
+            <span class="tech-tag">RAG</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Projects -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">📚</div>
+        <h2>Academic Projects</h2>
+      </div>
+      <div class="card-grid card-grid-3">
+        <div class="card project-card">
+          <span class="project-type">M.Sc. Thesis</span>
+          <h3>Human Activity Recognition on Distributed Infrastructure</h3>
+          <p>Built deep learning pipelines for smartphone sensor time-series classification. Scaled training and inference using distributed processing on <strong>Apache Spark</strong>, emphasizing efficient data handling and reproducible experimentation.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Deep Learning</span>
+            <span class="tech-tag">Apache Spark</span>
+            <span class="tech-tag">HAR</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">B.Sc. Capstone</span>
+          <h3>Real-time Logo Detection & Inpainting</h3>
+          <p>Designed GPU-accelerated algorithms in <strong>C/C++ using CUDA</strong> to detect static logos in broadcast sports video and perform real-time inpainting to remove visual overlays. Achieved real-time performance on HD video streams.</p>
+          <div class="project-tech">
+            <span class="tech-tag">C/C++</span>
+            <span class="tech-tag">CUDA</span>
+            <span class="tech-tag">Computer Vision</span>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <span class="project-type">B.Sc. Capstone</span>
+          <h3>IoT Gateway for Zigbee Devices</h3>
+          <p>Designed and implemented an edge IoT gateway in <strong>Python on Raspberry Pi</strong> to collect data from Zigbee-based devices, perform local aggregation and preprocessing, and forward structured telemetry to a backend platform.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Raspberry Pi</span>
+            <span class="tech-tag">Zigbee</span>
+            <span class="tech-tag">IoT</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Alireza Keshavarzian. All rights reserved.</p>
+    <p style="margin-top: 0.5rem;">
+      <a href="mailto:keshavarzian.alireza@gmail.com">keshavarzian.alireza@gmail.com</a> · 
+      <a href="https://github.com/Alireza-cman" target="_blank">GitHub</a> · 
+      <a href="https://scholar.google.ca/citations?hl=en&user=hl8PGP0AAAAJ" target="_blank">Google Scholar</a>
+    </p>
+  </footer>
+
+  <!-- Mobile Nav Toggle Script -->
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

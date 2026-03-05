@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Publications by Alireza Keshavarzian - Research papers on Machine Learning, Time Series Classification, and Healthcare AI.">
+  <title>Publications | Alireza Keshavarzian</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Alireza<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html" class="active">Publications</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1>Publications</h1>
+    <p>Peer-reviewed research in machine learning, time series analysis, and healthcare AI</p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Published Papers -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">📚</div>
+        <h2>Published Papers</h2>
+      </div>
+      <div class="card-grid">
+        <!-- HIERVAR MLSP 2024 -->
+        <div class="card pub-card">
+          <span class="pub-year">2024</span>
+          <h3><a href="https://doi.org/10.1109/MLSP58920.2024.10734772" target="_blank">HIERVAR: A Hierarchical Feature Selection Method for Time Series Analysis</a></h3>
+          <p class="pub-authors"><strong>Alireza Keshavarzian</strong>, Shahrokh Valaee</p>
+          <p class="pub-venue">IEEE International Workshop on Machine Learning for Signal Processing (MLSP) 2024</p>
+          <p class="pub-abstract">
+            Random representation methods like ROCKET and MiniROCKET generate powerful features but produce thousands of redundant ones. HIERVAR addresses this through a hierarchical feature selection approach combining ANOVA variance analysis with E-ROCKET. Our method substantially reduces features by over 94% while preserving classification accuracy, marking a significant advancement in time series feature selection.
+          </p>
+          <p class="pub-abstract"><strong>Key Contributions:</strong> Two-phase selection pipeline integrating ridge coefficient ranking with ANOVA filtering. Demonstrates ~90% feature reduction without accuracy loss across 108 UCR datasets.</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1109/MLSP58920.2024.10734772" class="pub-link" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z"/>
+                <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z"/>
+              </svg>
+              DOI
+            </a>
+            <a href="https://ieeexplore.ieee.org/document/10734772" class="pub-link" target="_blank">IEEE Xplore</a>
+          </div>
+        </div>
+
+        <!-- ICC 2024 -->
+        <div class="card pub-card">
+          <span class="pub-year">2024</span>
+          <h3><a href="https://doi.org/10.1109/ICC51166.2024.10622671" target="_blank">Time Series Classification Using Convolutional Kernel and Adaptive Dynamic Thresholding</a></h3>
+          <p class="pub-authors"><strong>Alireza Keshavarzian</strong>, Joyce K. Y. Wu, Chung-Wai Chow, Shahrokh Valaee</p>
+          <p class="pub-venue">IEEE International Conference on Communications (ICC) 2024</p>
+          <p class="pub-abstract">
+            A novel classification approach combining the Metropolis-Hastings algorithm within an MCMC framework for optimized feature selection. The method integrates convolutional kernels with randomized threshold exceedance rates (rTER) for robust feature extraction, and employs Locality-Sensitive Hashing (LSH) for diverse feature selection. Achieves state-of-the-art efficiency on medical time-series datasets.
+          </p>
+          <p class="pub-abstract"><strong>Key Contributions:</strong> Integration of MCMC-based adaptive sampling with LSH for feature diversification. Novel dynamic thresholding mechanism achieving 98.4% accuracy on CinCECGTorso dataset.</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1109/ICC51166.2024.10622671" class="pub-link" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z"/>
+                <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z"/>
+              </svg>
+              DOI
+            </a>
+            <a href="https://ieeexplore.ieee.org/document/10622671" class="pub-link" target="_blank">IEEE Xplore</a>
+          </div>
+        </div>
+
+        <!-- RASTER MLSP 2023 -->
+        <div class="card pub-card">
+          <span class="pub-year">2023</span>
+          <h3><a href="https://doi.org/10.1109/MLSP55844.2023.10285973" target="_blank">RASTER: Representation Learning for Time Series Classification using Scatter Score and Randomized Threshold Exceedance Rate</a></h3>
+          <p class="pub-authors"><strong>Alireza Keshavarzian</strong>, Shahrokh Valaee</p>
+          <p class="pub-venue">IEEE International Workshop on Machine Learning for Signal Processing (MLSP) 2023</p>
+          <p class="pub-abstract">
+            RASTER introduces a novel memory-efficient time series representation learning approach. It uses a modified Swendsen-Wang algorithm to create diverse filter banks, proposes Scatter Score (SS) as a fast metric to evaluate feature informativeness, and introduces randomized Threshold Exceedance Rate (rTER) for temporal-aware downsampling. RASTER significantly outperforms ROCKET, MiniROCKET, ResNet, and InceptionTime across 30 datasets.
+          </p>
+          <p class="pub-abstract"><strong>Key Contributions:</strong> Time Series Swendsen-Wang (TSSW) algorithm for filter generation. Scatter Score metric for dilation factor evaluation. rTER for localized temporal pattern detection.</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1109/MLSP55844.2023.10285973" class="pub-link" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z"/>
+                <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z"/>
+              </svg>
+              DOI
+            </a>
+            <a href="https://ieeexplore.ieee.org/document/10285973" class="pub-link" target="_blank">IEEE Xplore</a>
+          </div>
+        </div>
+
+        <!-- ICASSP 2023 -->
+        <div class="card pub-card">
+          <span class="pub-year">2023</span>
+          <h3><a href="https://doi.org/10.1109/ICASSP49357.2023.10094305" target="_blank">Representation Learning of Clinical Multivariate Time Series with Random Filter Banks</a></h3>
+          <p class="pub-authors"><strong>Alireza Keshavarzian</strong>, Hojjat Salehinejad, Shahrokh Valaee</p>
+          <p class="pub-venue">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2023</p>
+          <p class="pub-abstract">
+            The RandFreqButch method addresses the challenge of training ML models on limited medical time series data. By generating multiple random filters in the frequency domain with varied cutoff frequencies, the method creates enriched signal representations for classification. Experiments on EEG, ECG, and respiratory oscillometry datasets demonstrate significant performance improvements over baseline methods.
+          </p>
+          <p class="pub-abstract"><strong>Key Contributions:</strong> Frequency-domain augmentation strategy for limited healthcare data. Random lowpass/highpass/bandpass filter banks for feature enrichment. Up to 13% accuracy improvement on medical datasets.</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1109/ICASSP49357.2023.10094305" class="pub-link" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z"/>
+                <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z"/>
+              </svg>
+              DOI
+            </a>
+            <a href="https://ieeexplore.ieee.org/document/10094305" class="pub-link" target="_blank">IEEE Xplore</a>
+          </div>
+        </div>
+
+        <!-- FGCS 2019 -->
+        <div class="card pub-card">
+          <span class="pub-year">2019</span>
+          <h3><a href="https://doi.org/10.1016/j.future.2019.06.009" target="_blank">Modified Deep Residual Network Architecture Deployed on Serverless IoT Platform Based on Human Activity Recognition Application</a></h3>
+          <p class="pub-authors"><strong>Alireza Keshavarzian</strong> et al.</p>
+          <p class="pub-venue">Future Generation Computer Systems (Elsevier)</p>
+          <p class="pub-abstract">
+            This paper presents deep learning pipelines for smartphone sensor time-series classification in human activity recognition. The approach scales training and inference using distributed processing on Apache Spark, emphasizing efficient data handling and reproducible experimentation for IoT applications.
+          </p>
+          <p class="pub-abstract"><strong>Key Contributions:</strong> Modified ResNet architecture optimized for HAR. Serverless deployment architecture for IoT edge computing. Distributed training pipeline using Apache Spark.</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.future.2019.06.009" class="pub-link" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z"/>
+                <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z"/>
+              </svg>
+              DOI
+            </a>
+            <a href="https://www.sciencedirect.com/science/article/pii/S0167739X18327110" class="pub-link" target="_blank">ScienceDirect</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Themes -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <h2>Research Themes</h2>
+      </div>
+      <div class="card-grid card-grid-3">
+        <div class="card">
+          <h4 style="color: var(--primary); margin-bottom: 0.75rem;">Random Representation Learning</h4>
+          <p style="font-size: 0.95rem; margin-bottom: 0;">Methods like ROCKET, MiniROCKET, and RASTER that use randomized convolutional kernels to efficiently extract features from time series without expensive training procedures.</p>
+        </div>
+        <div class="card">
+          <h4 style="color: var(--primary); margin-bottom: 0.75rem;">Feature Selection</h4>
+          <p style="font-size: 0.95rem; margin-bottom: 0;">Techniques including HIERVAR, CoMIND, and CURVE for selecting compact, discriminative feature subsets while maintaining classification performance on high-dimensional data.</p>
+        </div>
+        <div class="card">
+          <h4 style="color: var(--primary); margin-bottom: 0.75rem;">Healthcare ML</h4>
+          <p style="font-size: 0.95rem; margin-bottom: 0;">Clinical applications including oscillometry analysis, EEG/ECG classification, and uncertainty-aware models for safety-critical medical decision support.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Alireza Keshavarzian. All rights reserved.</p>
+    <p style="margin-top: 0.5rem;">
+      <a href="mailto:keshavarzian.alireza@gmail.com">keshavarzian.alireza@gmail.com</a> · 
+      <a href="https://github.com/Alireza-cman" target="_blank">GitHub</a> · 
+      <a href="https://scholar.google.ca/citations?hl=en&user=hl8PGP0AAAAJ" target="_blank">Google Scholar</a>
+    </p>
+  </footer>
+
+  <!-- Mobile Nav Toggle Script -->
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
